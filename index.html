@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Dhruthi just for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Music -->
+  <audio id="bgm" loop preload="auto">
+    <source src="bgm.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Direct Clean Intro Page -->
+  <div id="intro-layer" role="dialog" aria-label="A letter for Dhruthi">
+    <canvas id="intro-canvas" aria-hidden="true"></canvas>
+
+    <div class="intro-layout">
+      <main class="letter-wrap">
+        <div class="hibiscus-badge reveal-item" style="--d: 0.05s" aria-hidden="true">✿</div>
+
+        <h1 class="letter-title reveal-item" style="--d: 0.15s">
+          Ello <span class="serif-italic">Bangaram</span> :))
+        </h1>
+
+        <div class="letter-body">
+          <p class="reveal-item" style="--d: 0.32s">
+            Seeing you overthinking makes me feel bad ree, really... Stop stressing...
+            <span class="pink-soft">nik exams unnay ra Dhruthi</span>
+          </p>
+
+          <p class="reveal-item" style="--d: 0.52s">
+            I'm not here to love you only on your good days or just for a few months.
+            Even at your worst, physically or mentally, I will still choose you
+          </p>
+
+          <p class="reveal-item" style="--d: 0.72s">
+            You can tell me anything about your past...
+            <span class="pink-soft">Nuvvu naatho emayyna share cheskovochu</span>,
+            and I'm not rushing youuuu. Seriously, you will never be judged by me.
+          </p>
+
+          <p class="reveal-item" style="--d: 0.92s">
+            And ni traumatic experiences won't push me away ree. They'll only make me want to
+            understand you better and be your safe space....!!
+            <span class="pink-soft">Niku naa dhaggara hide cheyalsina avasaram em ledu ra Dhruthi...</span>
+            ardham avthundhaa... waste fellow...!!
+          </p>
+
+          <p class="reveal-item" style="--d: 1.12s">
+            And I'm not trying to figure out whether I want you or not.
+            I already know I want you in my future, and even you know my answer...
+          </p>
+
+          <p class="letter-signoff reveal-item" style="--d: 1.32s">
+            I love you, <span class="serif-italic">Dhruthi ♡</span>
+          </p>
+        </div>
+      </main>
+
+      <!-- Right-side Arrow + "For You" Button (positioned higher up) -->
+      <aside class="cta-side reveal-item" style="--d: 1.52s">
+        <svg class="guide-arrow desktop-arrow" viewBox="0 0 132 76" fill="none" aria-hidden="true">
+          <path
+            class="arrow-path"
+            d="M4 62 C 42 62, 68 18, 120 22"
+            stroke="url(#arrowGrad)"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-dasharray="5 5"
+          />
+          <path
+            class="arrow-head"
+            d="M112 15 L122 22 L113 30"
+            stroke="#ffd4e6"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <defs>
+            <linearGradient id="arrowGrad" x1="4" y1="62" x2="122" y2="22" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="rgba(255, 212, 230, 0.25)" />
+              <stop offset="100%" stop-color="rgba(255, 212, 230, 0.95)" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <svg class="guide-arrow mobile-arrow" viewBox="0 0 50 64" fill="none" aria-hidden="true">
+          <path
+            class="arrow-path"
+            d="M25 4 C 29 22, 21 38, 25 56"
+            stroke="#ffd4e6"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-dasharray="4 4"
+          />
+          <path
+            class="arrow-head"
+            d="M18 49 L25 58 L32 49"
+            stroke="#ffd4e6"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+
+        <div class="cta-btn-group">
+          <button id="love-btn" class="love-btn" type="button">
+            <span>For You</span>
+            <span class="love-heart" aria-hidden="true">♡</span>
+          </button>
+          <p class="intro-hint">sound on · tap to open</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Main Portrait Canvas -->
+  <canvas id="wallpaper" aria-label="Dhruthi just for you"></canvas>
+
+  <!-- Space Starfield, Light-Arc & Blast Transition Canvas -->
+  <canvas id="warp-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle corner controls (appear softly after opening portrait) -->
+  <div id="portrait-controls" class="portrait-controls" aria-hidden="true">
+    <button id="audio-toggle" class="ctrl-btn" type="button" title="Toggle music" aria-label="Toggle music">♪</button>
+    <button id="replay-btn" class="ctrl-btn" type="button" title="Replay portrait reveal" aria-label="Replay portrait reveal">↻</button>
+  </div>
+
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+  <script src="intro.js"></script>
+</body>
+</html>
